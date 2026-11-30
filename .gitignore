@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+_build/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Runtime screenshots (F12 saves these; the curated set in
+# screenshots/ IS committed)
+screenshots/shot_*.png
+
+# Local scratch / installer leftovers - never commit these
+.pip-tmp/
+.wheels/
+.libs/
+.cleanpy/
+
+# Numba caches
+*.nbi
+*.nbc

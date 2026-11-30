@@ -1,0 +1,11 @@
+# Worm's Garden Adventure 3D — runtime requirements
+# Tested with Python 3.14.7 on Windows 11.
+#
+# REQUIRED (the pure-NumPy reference renderer needs only these three):
+numpy>=2.0
+pillow>=10.0
+pygame-ce>=2.5        # 'pygame>=2.5' works identically
+
+# OPTIONAL (enables `python main.py --numba`, roughly 5x faster):
+# numba>=0.60
+# The game runs correctly without it; the flag is simply ignored.

@@ -1,0 +1,3 @@
+# Optional extras. Install these on top of requirements.txt only if you want
+# the Numba fast path (`python main.py --numba`).
+numba>=0.60

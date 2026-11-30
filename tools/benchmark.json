@@ -1,0 +1,103 @@
+{
+  "seed": 1234,
+  "python": "3.14.7",
+  "numpy": "2.4.1",
+  "rows": [
+    {
+      "backend": "numpy",
+      "mode": "FAST",
+      "width": 392,
+      "height": 245,
+      "pixels": 96040,
+      "triangles": 16342,
+      "triangles_rasterised": 8429,
+      "render_ms_median": 348.4,
+      "render_ms_min": 348.4,
+      "theoretical_fps": 2.87
+    },
+    {
+      "backend": "numpy",
+      "mode": "BALANCED",
+      "width": 672,
+      "height": 420,
+      "pixels": 282240,
+      "triangles": 16342,
+      "triangles_rasterised": 8644,
+      "render_ms_median": 1575.7,
+      "render_ms_min": 1575.7,
+      "theoretical_fps": 0.63
+    },
+    {
+      "backend": "numpy",
+      "mode": "HIGH",
+      "width": 896,
+      "height": 560,
+      "pixels": 501760,
+      "triangles": 16342,
+      "triangles_rasterised": 8717,
+      "render_ms_median": 1933.4,
+      "render_ms_min": 1933.4,
+      "theoretical_fps": 0.52
+    },
+    {
+      "backend": "numpy",
+      "mode": "NATIVE",
+      "width": 1120,
+      "height": 700,
+      "pixels": 784000,
+      "triangles": 16342,
+      "triangles_rasterised": 8729,
+      "render_ms_median": 2549.6,
+      "render_ms_min": 2549.6,
+      "theoretical_fps": 0.39
+    },
+    {
+      "backend": "numba",
+      "mode": "FAST",
+      "width": 392,
+      "height": 245,
+      "pixels": 96040,
+      "triangles": 16342,
+      "triangles_rasterised": 8736,
+      "render_ms_median": 291.9,
+      "render_ms_min": 291.9,
+      "theoretical_fps": 3.43
+    },
+    {
+      "backend": "numba",
+      "mode": "BALANCED",
+      "width": 672,
+      "height": 420,
+      "pixels": 282240,
+      "triangles": 16342,
+      "triangles_rasterised": 9133,
+      "render_ms_median": 298.7,
+      "render_ms_min": 298.7,
+      "theoretical_fps": 3.35
+    },
+    {
+      "backend": "numba",
+      "mode": "HIGH",
+      "width": 896,
+      "height": 560,
+      "pixels": 501760,
+      "triangles": 16342,
+      "triangles_rasterised": 9241,
+      "render_ms_median": 353.2,
+      "render_ms_min": 353.2,
+      "theoretical_fps": 2.83
+    },
+    {
+      "backend": "numba",
+      "mode": "NATIVE",
+      "width": 1120,
+      "height": 700,
+      "pixels": 784000,
+      "triangles": 16342,
+      "triangles_rasterised": 9281,
+      "render_ms_median": 334.8,
+      "render_ms_min": 334.8,
+      "theoretical_fps": 2.99
+    }
+  ]
+}
