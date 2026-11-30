@@ -281,7 +281,7 @@ textures are generated procedurally with Pillow at start-up.
 A 3D garden maze adventure game project.
 
 ## 🎬 Game Demo Video
-[Worm.s.Garden.Adventure.3D.-.GEIAL31L-B2a.2026-12-01.05-30-58.mp4]
+[(https://github.com/fanzhao6662026-dot/-Worms-Garden-Adventure-3D/releases/download/v1.0/Worm.s.Garden.Adventure.3D.-.GEIAL31L-B2a.2026-12-01.05-30-58.mp4)]
 
 ## 📁 Project Structure
 - `assets/`: Game assets (textures, images, etc.)
