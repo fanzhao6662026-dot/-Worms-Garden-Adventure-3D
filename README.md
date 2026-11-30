@@ -276,3 +276,15 @@ It is **10 pages** (within the handbook's 6-10 page requirement), contains
 See [`statement/EXTERNAL_ASSETS.md`](statement/EXTERNAL_ASSETS.md).
 Short version: **no** third-party code or image assets are included. All
 textures are generated procedurally with Pillow at start-up.
+# Worms Garden Adventure 3D
+
+A 3D garden maze adventure game project.
+
+## 🎬 Game Demo Video
+[Worm.s.Garden.Adventure.3D.-.GEIAL31L-B2a.2026-12-01.05-30-58.mp4]
+
+## 📁 Project Structure
+- `assets/`: Game assets (textures, images, etc.)
+- `report/`: Project report and documentation
+- `worm_garden_3d/`: Main game source code
+- `tests/`: Test scripts and files
