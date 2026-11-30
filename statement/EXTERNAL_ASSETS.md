@@ -2,8 +2,8 @@
 
 **Project:** Worm's Garden Adventure 3D
 **Course:** Computer Graphics Programming — GEIAL31L-B2a
-**Author:** _[your name, Neptun code]_
-**Date:** _[submission date]_
+**Author:** Sun Xiaoyan (Neptun: tcv4rr)
+**Date:** 2026-12-01
 
 The handbook (§17.1) asks for a statement identifying any external code or
 assets used, with links and licences. This is that statement.

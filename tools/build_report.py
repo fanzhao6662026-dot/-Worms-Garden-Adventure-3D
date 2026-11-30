@@ -208,9 +208,9 @@ def title_page(doc):
         ("Computer Graphics Programming  \u2014  GEIAL31L-B2a", False),
         ("Institute of Informatics, University of Miskolc", False),
         ("", False),
-        ("Author:  ____________________________", True),
-        ("Neptun code:  ____________________________", True),
-        ("Date:  ____________________________", True),
+        ("Author:  Sun Xiaoyan", True),
+        ("Neptun code:  tcv4rr", True),
+        ("Date:  2026-12-01", True),
     ]
     for text, bold in lines:
         p = doc.add_paragraph()
